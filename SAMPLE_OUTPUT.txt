@@ -1,0 +1,16 @@
+Illustrative output only — not captured from a real network.
+
+CodeAlpha - Basic Network Sniffer
+--------------------------------
+Capture filter : ip or ip6
+Packet limit   : 25
+CSV output     : captured_packets.csv
+Payload preview: OFF (privacy-friendly default)
+
+Starting capture... Press Ctrl+C to stop.
+
+[001] TCP   192.0.2.10:51520  ->  198.51.100.20:443 | packet=60 B | payload=0 B
+[002] UDP   192.0.2.10:5353   ->  224.0.0.251:5353 | packet=78 B | payload=20 B
+
+Finished. Captured 2 packet(s).
+Packet summary saved to: captured_packets.csv
