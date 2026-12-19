@@ -2,14 +2,14 @@
 ## Basic Network Sniffer
 ### CodeAlpha Cyber Security Internship - Task 1
 
-**Student name:** __________________________  
-**College / department:** __________________________  
+**Student name:** Kanishka sachin suryawanshi  
+**College / department:** snd college of engineering and research center yeola (ENC DEPARTMENT)
 **Internship domain:** Cyber Security  
 **Project language:** Python  
 **Library:** Scapy  
-**Date:** __________________________
+**Date:**19/12/2026
 
----
+
 
 ## 1. Introduction
 
